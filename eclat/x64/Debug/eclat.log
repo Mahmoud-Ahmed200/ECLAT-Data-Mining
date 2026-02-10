@@ -1,0 +1,4 @@
+﻿  Source.cpp
+C:\Users\ma258\source\repos\eclat\eclat\Source.cpp(147,33): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\ma258\source\repos\eclat\eclat\Source.cpp(224,37): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  eclat.vcxproj -> C:\Users\ma258\source\repos\eclat\x64\Debug\eclat.exe
